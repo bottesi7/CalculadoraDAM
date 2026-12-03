@@ -1,0 +1,5 @@
+fetch: descarga información del repositorio remoto.
+pull: descarga e integra cambios.
+push: sube mis cambios a GitHub. 
+merge: une mis dos ramas.
+clone: copia un repositorio remoto
